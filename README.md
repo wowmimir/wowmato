@@ -1,0 +1,7 @@
+- fix saved section real time updating
+- fix video no sound
+- add comments section
+- add profile avatar
+- add login logout register button
+- fix aspect ratios (?)
+- recommendation algorithm
